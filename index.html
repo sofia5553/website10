@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Для кисоньки</title>
+    <link rel="stylesheet" href="styles.css?v=8" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="Подарочная переписка">
+      <section class="chat-app">
+        <header class="chat-header">
+          <button class="icon-button" type="button" aria-label="Назад">
+            <span aria-hidden="true">‹</span>
+          </button>
+          <div class="avatar">
+  <img src="./assets/avatar-cat.jpg" alt="Аватар">
+</div>
+          <div class="contact">
+            <h1>любимая</h1>
+            <p id="status">в сети</p>
+          </div>
+          <button class="icon-button" type="button" aria-label="Ночной режим">
+            <span aria-hidden="true">☾</span>
+          </button>
+        </header>
+
+        <div id="chat" class="chat" aria-live="polite"></div>
+
+        <footer class="composer">
+          <div id="quickReplies" class="quick-replies" aria-label="Варианты ответа"></div>
+          <div class="fake-input" aria-hidden="true">
+            <span>сообщение...</span>
+            <span class="mic">●</span>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js?v=8"></script>
+  </body>
+</html>
